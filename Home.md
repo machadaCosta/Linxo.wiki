@@ -1,6 +1,6 @@
 # Data layer 
 
-## _Retrofit_ objects
+## JSON objects
 
  album:
 * id
