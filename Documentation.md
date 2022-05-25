@@ -37,13 +37,14 @@ photo:
 
 ### Main classes
 The _data_ classes:
-* `Album`
-* `User`
+* `Album` with _id_, _title_,  _userId_ as immutable attributes and _author_ as mutable attribute (because it's obtained asynchronously)
+* `User` with _id_ and _name_ as immutable attributes
 * `Photo`
 
 The remote classes:
 * `FakeAPIService`: an interface containing the requests to API
 * `FakeRemoteDataSource`: an object, implementation of _Singleton pattern_ in _Kotlin_, declaring a _Retrofit_ service instance
+* `FakeRepository`: a class that contains the list of album, obtained via the `FakeRemoteDataSource` object, parameter of the constructor. It also contains a hash map of author, with _userId_ as a key, to easily seed each album with author name.
 
 ### References
 [developer.android.com: Guide to app architecture](https://developer.android.com/topic/architecture)
