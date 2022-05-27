@@ -49,9 +49,9 @@ The remote classes:
 * `FakeRepository`: a class that contains the list of album, obtained via the `FakeRemoteDataSource` object, parameter of the constructor. It also contains a hash map of author, with _userId_ as a key, to easily seed each album with author name.
 
 ### References
-[developer.android.com: Guide to app architecture](https://developer.android.com/topic/architecture){:target="_blank"}
+[developer.android.com: Guide to app architecture](https://developer.android.com/topic/architecture)
 
-[ChillCODING/Blog](https://www.chillcoding.com/blog/){:target="_blank"}
+[ChillCODING/Blog](https://www.chillcoding.com/blog/)
 
 ## UI Layer
 
@@ -69,6 +69,6 @@ This project uses the following Architecture Components:
 * _Navigation_ with _fragments_ (to switch between screens)
 
 ### References
-[developer.android.com: Advanced RecyclerView use cases](https://developer.android.com/courses/pathways/android-development-with-kotlin-10){:target="_blank"}
+[developer.android.com: Advanced RecyclerView use cases](https://developer.android.com/courses/pathways/android-development-with-kotlin-10)
 
-[developer.android.com: App navigation](https://developer.android.com/courses/pathways/android-development-with-kotlin-6){:target="_blank"}
+[developer.android.com: App navigation](https://developer.android.com/courses/pathways/android-development-with-kotlin-6)
