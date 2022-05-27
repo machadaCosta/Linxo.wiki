@@ -4,6 +4,8 @@ The interest of using this recommended _Architecture Components_ is:
 * Drive UI from data models
 * Support offline mode
 
+![Class Diagram](https://github.com/machadaCosta/Linxo/blob/master/app/src/main/linxo-class-diagram.png)
+
 ## Data layer
 The _Data layer_ is composed of 2 parts:
 * **Repository**: business logic `FakeRepository`
@@ -47,7 +49,26 @@ The remote classes:
 * `FakeRepository`: a class that contains the list of album, obtained via the `FakeRemoteDataSource` object, parameter of the constructor. It also contains a hash map of author, with _userId_ as a key, to easily seed each album with author name.
 
 ### References
-[developer.android.com: Guide to app architecture](https://developer.android.com/topic/architecture)
+[developer.android.com: Guide to app architecture](https://developer.android.com/topic/architecture){:target="_blank"}
 
-[ChillCODING/Blog](https://www.chillcoding.com/blog/)
+[ChillCODING/Blog](https://www.chillcoding.com/blog/){:target="_blank"}
 
+## UI Layer
+
+The _UI layer_ is in charge of displaying data.
+
+It's composed of:
+* **UI elements** like `Fragment` and `Activity`
+* **UI State** holders like `ViewModel`
+
+This project uses the following Architecture Components:
+* _viewModel_ (to hold data)
+* _liveData_ (to update data)
+* _viewBinding_ (to inflate layout)
+* _dataBinding_ (to handle click on item list, for example)
+* _Navigation_ with _fragments_ (to switch between screens)
+
+### References
+[developer.android.com: Advanced RecyclerView use cases](https://developer.android.com/courses/pathways/android-development-with-kotlin-10){:target="_blank"}
+
+[developer.android.com: App navigation](https://developer.android.com/courses/pathways/android-development-with-kotlin-6){:target="_blank"}
