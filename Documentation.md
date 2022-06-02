@@ -73,3 +73,7 @@ This project uses the following Architecture Components:
 [developer.android.com: Advanced RecyclerView use cases](https://developer.android.com/courses/pathways/android-development-with-kotlin-10)
 
 [developer.android.com: App navigation](https://developer.android.com/courses/pathways/android-development-with-kotlin-6)
+
+[developer.android.com: Compose](https://developer.android.com/courses/pathways/compose#codelab-https://developer.android.com/codelabs/jetpack-compose-state)
+
+[github.com/android: Architecture samples](https://github.com/android/architecture-samples)
