@@ -7,15 +7,15 @@ The interest of using this recommended _Architecture Components_ is:
 ![Class Diagram](https://github.com/machadaCosta/Linxo/blob/master/app/src/main/linxo-class-diagram.png)
 
 ## Data layer
-The _Data layer_ is composed of 2 parts:
-* **Repository**: business logic `FakeRepository`
-* **Data Source**: remote (and local) `FakeRemoteDataSource`
-
-It's in charge of data rules.
+The _Data layer_ is in charge of data rules:
 
 -> how app creates, stores, changes data
 
 -> repository can have one to many data sources
+
+It's composed of:
+* **Repository**: business logic `FakeRepository`
+* **Data Source**: remote (and local) `FakeRemoteDataSource`
 
 ### API endpoints
 * albums: [https://jsonplaceholder.typicode.com/albums](https://jsonplaceholder.typicode.com/albums)
@@ -67,6 +67,7 @@ This project uses the following Architecture Components:
 * _viewBinding_ (to inflate layout)
 * _dataBinding_ (to handle click on item list, for example)
 * _Navigation_ with _fragments_ (to switch between screens)
+* _Compose_ (for the second screen)
 
 ### References
 [developer.android.com: Advanced RecyclerView use cases](https://developer.android.com/courses/pathways/android-development-with-kotlin-10)
